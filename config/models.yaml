@@ -192,7 +192,7 @@ models:
 
   - id: dots-studio/dots-3-note-preview:free
     tier: free
-    enabled: true
+    enabled: false
     key: free
     max_tokens: 8000
     reasoning:
@@ -200,7 +200,7 @@ models:
     price_in: 0
     price_out: 0
     context_tokens: 512000
-    notes: null
+    notes: "Disabled 2026-12-07 by the weekly model check: missing from OpenRouter's catalog."
 
   - id: qwen/qwen3.8-27b:free
     tier: free
@@ -338,14 +338,14 @@ models:
 
   - id: recursive/flint-v1.0:free
     tier: free
-    enabled: true
+    enabled: false
     max_tokens: 8000
     reasoning:
       effort: high
     price_in: 0
     price_out: 0
     context_tokens: 262144
-    notes: "Added by the weekly model check on 2026-11-02 (released 2026-10-21); not probed yet."
+    notes: "Added by the weekly model check on 2026-11-02 (released 2026-10-21); not probed yet. Disabled 2026-12-07 by the weekly model check: missing from OpenRouter's catalog."
 
   - id: anthropic/claude-fable-5.2
     tier: frontier
@@ -360,25 +360,25 @@ models:
 
   - id: baidu/ernie-5.5-flash-preview:free
     tier: free
-    enabled: true
+    enabled: false
     max_tokens: 8000
     reasoning:
       effort: high
     price_in: 0
     price_out: 0
     context_tokens: 1024000
-    notes: "Added by the weekly model check on 2026-11-16 (released 2026-11-10); not probed yet."
+    notes: "Added by the weekly model check on 2026-11-16 (released 2026-11-10); not probed yet. Disabled 2026-12-07 by the weekly model check: missing from OpenRouter's catalog."
 
   - id: inclusionai/ling-3.2-flash:free
     tier: free
-    enabled: true
+    enabled: false
     max_tokens: 8000
     reasoning:
       effort: high
     price_in: 0
     price_out: 0
     context_tokens: 1048576
-    notes: "Added by the weekly model check on 2026-11-16 (released 2026-11-13); not probed yet."
+    notes: "Added by the weekly model check on 2026-11-16 (released 2026-11-13); not probed yet. Disabled 2026-12-07 by the weekly model check: missing from OpenRouter's catalog."
 
   - id: liquid/lfm-3-1.7b:free
     tier: free
@@ -412,3 +412,122 @@ models:
     price_out: 0
     context_tokens: 1048576
     notes: "Disabled 2026-11-20: OpenRouter 403 on 9/9 live calls since 17 Nov, 'only available on agentic harnesses'."
+
+  - id: anthropic/claude-mythos-5
+    tier: frontier
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 10
+    price_out: 50
+    context_tokens: 1000000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-10-29); not probed yet."
+
+  - id: anthropic/claude-mythos-5.1
+    tier: frontier
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 10
+    price_out: 50
+    context_tokens: 1000000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-10-29); not probed yet."
+
+  - id: anthropic/claude-mythos-5.2
+    tier: frontier
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 8
+    price_out: 40
+    context_tokens: 1000000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-11-09); not probed yet."
+
+  - id: openai/gpt-5.6-cyber
+    tier: frontier
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 12.5
+    price_out: 75
+    context_tokens: 400000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-10-29); not probed yet."
+
+  - id: openai/gpt-6.2-astra
+    tier: frontier
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 8
+    price_out: 40
+    context_tokens: 1050000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-11-17); not probed yet."
+
+  - id: openai/gpt-6.2-astra-pro
+    tier: frontier
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 8
+    price_out: 40
+    context_tokens: 1050000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-11-17); not probed yet."
+
+  - id: openai/gpt-6.2-sol
+    tier: frontier
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 2
+    price_out: 10
+    context_tokens: 1050000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-11-17); not probed yet."
+
+  - id: openai/gpt-6.2-sol-pro
+    tier: frontier
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 2
+    price_out: 10
+    context_tokens: 1050000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-11-17); not probed yet."
+
+  - id: recursive/flint-v1.1:free
+    tier: free
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 0
+    price_out: 0
+    context_tokens: 262144
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-12-02); test call not refused."
+
+  - id: scaledown/toolcall:free
+    tier: free
+    enabled: true
+    max_tokens: 8000
+    price_in: 0
+    price_out: 0
+    context_tokens: 1000000
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-12-01); test call not refused."
+
+  - id: ~recursive/flint-latest:free
+    tier: free
+    enabled: true
+    max_tokens: 8000
+    reasoning:
+      effort: high
+    price_in: 0
+    price_out: 0
+    context_tokens: 262144
+    notes: "Added by the weekly model check on 2026-12-07 (released 2026-12-02); test call not refused."
